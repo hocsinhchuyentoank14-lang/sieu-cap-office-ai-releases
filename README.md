@@ -23,9 +23,9 @@
 
 <br />
 
-<img src="./docs/screenshots/01-word-nd30-ai.png" alt="Giao diện chính Siêu Cấp Office A.i — Soạn thảo chuẩn NĐ 30 và Thanh điều khiển AI bên trái" width="100%" />
+<img src="./docs/screenshots/01-word-nd30-ai.png" alt="Giao diện chính Siêu Cấp Office A.i — Mẫu Quyết định (trực tiếp) chuẩn NĐ 30 và Thanh điều khiển AI bên trái" width="100%" />
 
-<sub><em>Giao diện thực tế trên máy tính: Soạn thảo Quyết định chuẩn Nghị định 30/2020/NĐ-CP kết hợp Thanh điều khiển AI nhanh bên trái và nút bật/tắt AI Realtime trực quan.</em></sub>
+<sub><em>Giao diện thực tế trên máy tính: Mẫu <strong>Quyết định (trực tiếp)</strong> tạo từ kho <strong>Văn bản mới</strong> chuẩn Nghị định 30/2020/NĐ-CP, kết hợp Thanh điều khiển AI nhanh bên trái (<code>Qwen3.5-2B</code> tích hợp sẵn) và nút bật/tắt AI Realtime.</em></sub>
 
 </div>
 
