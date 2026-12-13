@@ -125,7 +125,7 @@ Hỗ trợ chế độ máy tính bảng với vùng trang A4 tự phóng to d�
 
 ---
 
-## Tải về chính thức (`v0.2.0`)
+## Tải về chính thức (`v0.2.1`)
 
 👉 **[Xem trang phát hành mới nhất (Latest Release)](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/latest)**
 
@@ -133,26 +133,26 @@ Hỗ trợ chế độ máy tính bảng với vùng trang A4 tự phóng to d�
 
 ### Máy tính (Windows • Linux • macOS)
 
-| Hệ điều hành | Gói cài đặt (`v0.2.0`) | Dung lượng | Khuyên dùng cho |
+| Hệ điều hành | Gói cài đặt (`v0.2.1`) | Dung lượng | Khuyên dùng cho |
 | --- | --- | :---: | --- |
-| **Windows 10/11 (Setup)** | [Sieu-Cap-Office-Ai-0.2.0-x64-Offline-AI-Setup.exe](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.0/Sieu-Cap-Office-Ai-0.2.0-x64-Offline-AI-Setup.exe) | ~1.31 GB | Cài đặt chuẩn NSIS, gắn menu chuột phải & liên kết `.docx/.xlsx/.pdf` |
-| **Windows 10/11 (Portable)** | [Sieu-Cap-Office-Ai-0.2.0-windows-x64-portable.zip](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.0/Sieu-Cap-Office-Ai-0.2.0-windows-x64-portable.zip) | ~1.22 GB | Giải nén chạy ngay từ ổ D: / USB không cần quyền Admin |
-| **Linux (Universal)** | [Sieu-Cap-Office-Ai-0.2.0-linux-x64-offline-ai.AppImage](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.0/Sieu-Cap-Office-Ai-0.2.0-linux-x64-offline-ai.AppImage) | ~1.29 GB | Mọi bản phân phối Linux, hỗ trợ tự cập nhật & khởi động lại |
-| **Linux (Ubuntu / Debian)** | [Sieu-Cap-Office-Ai-0.2.0-linux-x64-offline-ai.deb](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.0/Sieu-Cap-Office-Ai-0.2.0-linux-x64-offline-ai.deb) | ~1.23 GB | Ubuntu, Debian, Linux Mint, Pop!_OS |
-| **Linux (Fedora / RHEL)** | [Sieu-Cap-Office-Ai-0.2.0-linux-x64-offline-ai.rpm](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.0/Sieu-Cap-Office-Ai-0.2.0-linux-x64-offline-ai.rpm) | ~1.23 GB | Fedora, RHEL, CentOS Stream, openSUSE |
-| **macOS Apple Silicon** | [Sieu-Cap-Office-Ai-0.2.0-macos-arm64-offline-ai.dmg](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.0/Sieu-Cap-Office-Ai-0.2.0-macos-arm64-offline-ai.dmg) | ~1.23 GB | Mac chip **M1 / M2 / M3 / M4** (tăng tốc **Metal GPU**) |
-| **macOS Intel (`x86_64`)** | [Sieu-Cap-Office-Ai-0.2.0-macos-x64-offline-ai.dmg](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.0/Sieu-Cap-Office-Ai-0.2.0-macos-x64-offline-ai.dmg) | ~1.23 GB | Mac dùng chip **Intel 64-bit** |
+| **Windows 10/11 (Setup)** | [Sieu-Cap-Office-Ai-0.2.1-x64-Offline-AI-Setup.exe](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.1/Sieu-Cap-Office-Ai-0.2.1-x64-Offline-AI-Setup.exe) | ~1.31 GB | Cài đặt chuẩn NSIS, gắn menu chuột phải & liên kết `.docx/.xlsx/.pdf` |
+| **Windows 10/11 (Portable)** | [Sieu-Cap-Office-Ai-0.2.1-windows-x64-portable.zip](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.1/Sieu-Cap-Office-Ai-0.2.1-windows-x64-portable.zip) | ~1.22 GB | Giải nén chạy ngay từ ổ D: / USB không cần quyền Admin |
+| **Linux (Universal)** | [Sieu-Cap-Office-Ai-0.2.1-linux-x64-offline-ai.AppImage](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.1/Sieu-Cap-Office-Ai-0.2.1-linux-x64-offline-ai.AppImage) | ~1.29 GB | Mọi bản phân phối Linux, hỗ trợ tự cập nhật & khởi động lại |
+| **Linux (Ubuntu / Debian)** | [Sieu-Cap-Office-Ai-0.2.1-linux-x64-offline-ai.deb](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.1/Sieu-Cap-Office-Ai-0.2.1-linux-x64-offline-ai.deb) | ~1.23 GB | Ubuntu, Debian, Linux Mint, Pop!_OS |
+| **Linux (Fedora / RHEL)** | [Sieu-Cap-Office-Ai-0.2.1-linux-x64-offline-ai.rpm](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.1/Sieu-Cap-Office-Ai-0.2.1-linux-x64-offline-ai.rpm) | ~1.23 GB | Fedora, RHEL, CentOS Stream, openSUSE |
+| **macOS Apple Silicon** | [Sieu-Cap-Office-Ai-0.2.1-macos-arm64-offline-ai.dmg](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.1/Sieu-Cap-Office-Ai-0.2.1-macos-arm64-offline-ai.dmg) | ~1.23 GB | Mac chip **M1 / M2 / M3 / M4** (tăng tốc **Metal GPU**) |
+| **macOS Intel (`x86_64`)** | [Sieu-Cap-Office-Ai-0.2.1-macos-x64-offline-ai.dmg](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.1/Sieu-Cap-Office-Ai-0.2.1-macos-x64-offline-ai.dmg) | ~1.23 GB | Mac dùng chip **Intel 64-bit** |
 
 ### Android (ARM64 — Android 8.0+)
 
-| Phiên bản | Tệp APK (`v0.2.0`) | Dung lượng | Tính năng |
+| Phiên bản | Tệp APK (`v0.2.1`) | Dung lượng | Tính năng |
 | --- | --- | :---: | --- |
-| **Siêu Cấp Office A.i (Suite)** | [Sieu-Cap-Office-Ai-0.2.0-android-arm64-ondevice-ai.apk](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.0/Sieu-Cap-Office-Ai-0.2.0-android-arm64-ondevice-ai.apk) | 51 MB | Trọn bộ **Docs + Sheets + PDF + AI On-Device** (Gemini Nano / Gemma 4) |
-| **Siêu Cấp Docs** | [Sieu-Cap-Docs-0.2.0-android-arm64-github.apk](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.0/Sieu-Cap-Docs-0.2.0-android-arm64-github.apk) | 23 MB | Ứng dụng soạn thảo văn bản NĐ 30 gọn nhẹ |
-| **Siêu Cấp Sheets** | [Sieu-Cap-Sheets-0.2.0-android-arm64-github.apk](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.0/Sieu-Cap-Sheets-0.2.0-android-arm64-github.apk) | 23 MB | Ứng dụng bảng tính `.xlsx` gọn nhẹ |
-| **Siêu Cấp PDF** | [Sieu-Cap-PDF-0.2.0-android-arm64-github.apk](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.0/Sieu-Cap-PDF-0.2.0-android-arm64-github.apk) | 28 MB | Ứng dụng PDF Studio & OCR Tiếng Việt |
+| **Siêu Cấp Office A.i (Suite)** | [Sieu-Cap-Office-Ai-0.2.1-android-arm64-ondevice-ai.apk](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.1/Sieu-Cap-Office-Ai-0.2.1-android-arm64-ondevice-ai.apk) | 51 MB | Trọn bộ **Docs + Sheets + PDF + AI On-Device** (Gemini Nano / Gemma 4) |
+| **Siêu Cấp Docs** | [Sieu-Cap-Docs-0.2.1-android-arm64-github.apk](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.1/Sieu-Cap-Docs-0.2.1-android-arm64-github.apk) | 23 MB | Ứng dụng soạn thảo văn bản NĐ 30 gọn nhẹ |
+| **Siêu Cấp Sheets** | [Sieu-Cap-Sheets-0.2.1-android-arm64-github.apk](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.1/Sieu-Cap-Sheets-0.2.1-android-arm64-github.apk) | 23 MB | Ứng dụng bảng tính `.xlsx` gọn nhẹ |
+| **Siêu Cấp PDF** | [Sieu-Cap-PDF-0.2.1-android-arm64-github.apk](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.1/Sieu-Cap-PDF-0.2.1-android-arm64-github.apk) | 28 MB | Ứng dụng PDF Studio & OCR Tiếng Việt |
 
-🔒 **Kiểm tra toàn vẹn tệp tải về:** Tải [SHA256SUMS.txt](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.0/SHA256SUMS.txt) để đối chiếu mã băm SHA-256 cho toàn bộ 11 gói phát hành.
+🔒 **Kiểm tra toàn vẹn tệp tải về:** Tải [SHA256SUMS.txt](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/download/v0.2.1/SHA256SUMS.txt) để đối chiếu mã băm SHA-256 cho toàn bộ 11 gói phát hành.
 
 ---
 
@@ -178,14 +178,14 @@ Khi có phiên bản mới được xuất bản trên kho này, ứng dụng s�
 ### Linux
 ```bash
 # Chạy trực tiếp bằng AppImage (mọi distro)
-chmod +x Sieu-Cap-Office-Ai-0.2.0-linux-x64-offline-ai.AppImage
-./Sieu-Cap-Office-Ai-0.2.0-linux-x64-offline-ai.AppImage
+chmod +x Sieu-Cap-Office-Ai-0.2.1-linux-x64-offline-ai.AppImage
+./Sieu-Cap-Office-Ai-0.2.1-linux-x64-offline-ai.AppImage
 
 # Hoặc cài đặt hệ thống trên Ubuntu / Debian / Mint
-sudo apt install ./Sieu-Cap-Office-Ai-0.2.0-linux-x64-offline-ai.deb
+sudo apt install ./Sieu-Cap-Office-Ai-0.2.1-linux-x64-offline-ai.deb
 
 # Hoặc cài đặt hệ thống trên Fedora / RHEL
-sudo dnf install ./Sieu-Cap-Office-Ai-0.2.0-linux-x64-offline-ai.rpm
+sudo dnf install ./Sieu-Cap-Office-Ai-0.2.1-linux-x64-offline-ai.rpm
 ```
 
 ### macOS (Lưu ý Gatekeeper lần mở đầu)
