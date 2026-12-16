@@ -2,7 +2,7 @@
 
 **Cập nhật lần cuối / Last Updated:** 2026-12-16  
 **Nhà phát triển & Bản quyền / Developer & Copyright:** Nguyễn Hiệp (`© 2026 Nguyễn Hiệp`)  
-**Mã gói Android / Android Package ID:** `vn.sieucapofficeai.desktop`  
+**Mã gói Android / Android Package ID:** `vn.sieucapofficeai.suite` (Google Play) · `vn.sieucapofficeai.desktop` (GitHub APK) · `vn.sieucapofficeai.docs` · `vn.sieucapofficeai.sheets` · `vn.sieucapofficeai.pdf`  
 **Liên hệ / Contact:** Zalo [`0369889558`](https://zalo.me/0369889558) · Facebook [Nguyễn Hiệp](https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN) · [GitHub Issues](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/issues) · [Giấy phép sử dụng (LICENSE)](./LICENSE)
 
 ---
