@@ -1,0 +1,93 @@
+================================================================================
+GIẤY PHÉP SỬ DỤNG & BẢN QUYỀN PHẦN MỀM — SIÊU CẤP OFFICE A.I
+(Bản Tiếng Việt bên dưới • English Version Follows Below)
+================================================================================
+
+Phiên bản Giấy phép: 1.0 (Cập nhật: 2026)
+Phần mềm: Siêu Cấp Office A.i (bao gồm các phiên bản Siêu Cấp Docs, Siêu Cấp Sheets, Siêu Cấp PDF)
+Bản quyền: © 2026 Nguyễn Hiệp. Bảo lưu mọi quyền.
+
+THÔNG TIN TÁC GIẢ, BẢN QUYỀN & NGUỒN GỐC CHÍNH THỨC
+- Tác giả & Chủ sở hữu bản quyền: Nguyễn Hiệp
+- Facebook chính thức: https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN
+- Zalo liên hệ & hỗ trợ: 0369889558 (https://zalo.me/0369889558)
+- Nguồn phát hành chính thức: https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases
+
+--------------------------------------------------------------------------------
+PHẦN I — ĐIỀU KHOẢN TIẾNG VIỆT
+--------------------------------------------------------------------------------
+
+1. ĐỐI TƯỢNG ĐƯỢC SỬ DỤNG MIỄN PHÍ
+Tác giả Nguyễn Hiệp cấp quyền sử dụng MIỄN PHÍ, không độc quyền và không chuyển nhượng đối với phần mềm Siêu Cấp Office A.i cho các đối tượng sau:
+  a) Người dùng cá nhân: Sử dụng cho mục đích cá nhân, học tập, nghiên cứu phi thương mại.
+  b) Cơ quan, tổ chức thuộc Nhà nước: Cơ quan hành chính nhà nước các cấp, đơn vị sự nghiệp công lập (trường học công lập, bệnh viện công lập, viện nghiên cứu công lập...), cơ quan Đảng Cộng sản Việt Nam, lực lượng vũ trang nhân dân (Công an nhân dân, Quân đội nhân dân) và các tổ chức chính trị - xã hội.
+
+2. ĐỐI TƯỢNG THƯƠNG MẠI & CÁC TỔ CHỨC KHÁC (PHẢI LIÊN HỆ CẤP PHÉP)
+Mọi đối tượng KHÔNG thuộc Mục 1 — bao gồm nhưng không giới hạn ở: doanh nghiệp tư nhân, công ty cổ phần/TNHH, doanh nghiệp nhà nước hoạt động sản xuất kinh doanh thương mại, hộ kinh doanh cá thể sử dụng cho hoạt động thu lợi, tổ chức tư nhân/quốc tế và các tổ chức khác — bắt buộc phải liên hệ trực tiếp tác giả Nguyễn Hiệp qua Facebook hoặc Zalo nêu trên để được cấp phép sử dụng hợp lệ trước khi triển khai hoặc sử dụng.
+
+3. QUY ĐỊNH CHIA SẺ & GHI RÕ NGUỒN GỐC, BẢN QUYỀN
+Bạn được phép chia sẻ, giới thiệu phần mềm Siêu Cấp Office A.i miễn phí cho người khác với điều kiện TUÂN THỦ ĐẦY ĐỦ tất cả các yêu cầu sau:
+  a) Giữ nguyên tệp cài đặt/gói phát hành gốc từ trang phát hành chính thức; không đóng gói kèm quảng cáo, phần mềm rác, mã độc hoặc thu bất kỳ khoản phí nào khi chia sẻ.
+  b) Bắt buộc phải ghi rõ nguồn gốc phần mềm và thông tin bản quyền tác giả khi chia sẻ ở bất kỳ hình thức nào (bài viết, website, mạng xã hội, nhóm chat, tài liệu hướng dẫn...):
+     - Phần mềm: Siêu Cấp Office A.i
+     - Nguồn gốc chính thức: https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases
+     - Bản quyền tác giả: Nguyễn Hiệp
+     - Facebook: https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN
+     - Zalo: 0369889558 (https://zalo.me/0369889558)
+
+4. CÁC HÀNH VI NGHIÊM CẤM
+Nếu không có sự đồng ý bằng văn bản của tác giả Nguyễn Hiệp, nghiêm cấm mọi cá nhân hoặc tổ chức thực hiện các hành vi sau:
+  a) Mua bán, cho thuê, thương mại hóa, thu phí tải về hoặc gắn phần mềm vào gói dịch vụ thương mại có thu tiền.
+  b) Đổi tên phần mềm (rebrand), mạo nhận tác giả, xóa bỏ hoặc làm sai lệch thông báo bản quyền và thông tin liên hệ của tác giả.
+  c) Sửa đổi, biên dịch lại, dịch ngược (reverse engineer), bẻ khóa hoặc tạo phiên bản phái sinh từ bộ cài đặt/tệp nhị phân của phần mềm.
+
+5. THÀNH PHẦN MÃ NGUỒN MỞ CỦA BÊN THỨ BA
+Phần mềm có tích hợp một số thư viện mã nguồn mở và thành phần AI bên thứ ba (như Rust ecosystem, Tauri, React, TipTap, Tesseract, llama.cpp, các mô hình mở Qwen/Gemma/LiteRT-LM, phông chữ Liberation Serif...). Các thành phần bên thứ ba này giữ nguyên giấy phép gốc của tác giả tương ứng và không làm thay đổi quyền sở hữu độc quyền của Nguyễn Hiệp đối với phần mềm Siêu Cấp Office A.i.
+
+6. TUYÊN BỐ MIỄN TRỪ TRÁCH NHIỆM
+Phần mềm được cung cấp theo nguyên trạng ("AS IS"), không kèm bảo đảm ngụ ý nào về tính thương mại hoặc phù hợp cho một mục đích riêng biệt. Trong giới hạn tối đa pháp luật cho phép, tác giả Nguyễn Hiệp không chịu trách nhiệm đối với bất kỳ thiệt hại trực tiếp hoặc gián tiếp nào phát sinh từ việc sử dụng hoặc không thể sử dụng phần mềm.
+
+================================================================================
+PART II — ENGLISH VERSION
+================================================================================
+
+SOFTWARE LICENSE & COPYRIGHT AGREEMENT — SIÊU CẤP OFFICE A.I
+License Version: 1.0 (Updated: 2026)
+Software: Siêu Cấp Office A.i (including standalone editions Siêu Cấp Docs, Siêu Cấp Sheets, Siêu Cấp PDF)
+Copyright: © 2026 Nguyễn Hiệp. All rights reserved.
+
+AUTHOR, COPYRIGHT HOLDER & OFFICIAL ORIGIN
+- Author & Copyright Holder: Nguyễn Hiệp
+- Official Facebook: https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN
+- Zalo Contact & Support: 0369889558 (https://zalo.me/0369889558)
+- Official GitHub Releases: https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases
+
+1. PERMITTED FREE USE
+The author, Nguyễn Hiệp, grants a non-exclusive, non-transferable, royalty-free license to use Siêu Cấp Office A.i solely to:
+  a) Individual Users: Personal, educational, or non-commercial private use.
+  b) State Agencies & Public Sector Organizations: Government/state administrative agencies at all levels, public service units (public schools, public hospitals, public research institutes, etc.), Communist Party agencies, Armed Forces (People's Public Security / Police, People's Army / Military), and socio-political organizations.
+
+2. COMMERCIAL & OTHER ORGANIZATIONS (CONTACT REQUIRED)
+All entities NOT covered by Section 1 — including without limitation private enterprises, corporations/LLCs, commercial State-Owned Enterprises (SOEs), commercial sole proprietorships/business households, private/international organizations, and any commercial usage — MUST contact Nguyễn Hiệp directly via the Facebook or Zalo channels above to obtain an authorized license prior to deployment or use.
+
+3. REDISTRIBUTION & MANDATORY ATTRIBUTION
+You may share the original, unmodified installer or official release package of Siêu Cấp Office A.i free of charge ONLY if you strictly comply with all of the following conditions:
+  a) Keep the original package completely unmodified, free of charge, and free from bundled ads, bloatware, or malware.
+  b) Clearly credit the software origin and copyright holder in every share, post, website, chat group, or guide:
+     - Software: Siêu Cấp Office A.i
+     - Official Source: https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases
+     - Copyright Author: Nguyễn Hiệp
+     - Facebook: https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN
+     - Zalo: 0369889558 (https://zalo.me/0369889558)
+
+4. PROHIBITED ACTIONS
+Without prior written authorization from Nguyễn Hiệp, you may NOT:
+  a) Sell, rent, sublicense, charge download/usage fees, or bundle the software into paid commercial offerings.
+  b) Rebrand, rename, claim authorship of, or remove/alter copyright and contact notices in the software.
+  c) Modify, decompile, reverse-engineer, bypass protections, or create unauthorized derivative builds from the software binaries/installers.
+
+5. THIRD-PARTY OPEN-SOURCE COMPONENTS
+This software bundles third-party open-source libraries and AI components (such as the Rust ecosystem, Tauri, React, TipTap, Tesseract, llama.cpp, open-weights models like Qwen/Gemma/LiteRT-LM, and Liberation Serif fonts). Those components remain governed by their respective licenses and do not alter Nguyễn Hiệp's proprietary copyright over Siêu Cấp Office A.i.
+
+6. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. TO THE MAXIMUM EXTENT PERMITTED BY LAW, NGUYỄN HIỆP SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THIS SOFTWARE.

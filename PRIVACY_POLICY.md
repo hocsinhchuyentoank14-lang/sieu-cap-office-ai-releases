@@ -1,9 +1,9 @@
 # Chính sách Quyền riêng tư / Privacy Policy — Siêu Cấp Office A.i
 
-**Cập nhật lần cuối / Last Updated:** 2026-12-09  
-**Nhà phát triển / Developer:** SuperVjpProMaxUltraPlusHighQualityVN  
+**Cập nhật lần cuối / Last Updated:** 2026-12-16  
+**Nhà phát triển & Bản quyền / Developer & Copyright:** Nguyễn Hiệp (`© 2026 Nguyễn Hiệp`)  
 **Mã gói Android / Android Package ID:** `vn.sieucapofficeai.desktop`  
-**Liên hệ / Contact:** Zalo `0369889558` · [GitHub Issues](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai/issues)
+**Liên hệ / Contact:** Zalo [`0369889558`](https://zalo.me/0369889558) · Facebook [Nguyễn Hiệp](https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN) · [GitHub Issues](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/issues) · [Giấy phép sử dụng (LICENSE)](./LICENSE)
 
 ---
 
@@ -32,8 +32,10 @@
 - Bộ chọn tệp hệ thống (Android Storage Access Framework): Ứng dụng chỉ đọc/ghi đúng các tệp do bạn chủ động chọn.
 - Trên riêng bản APK phân phối trực tiếp từ GitHub (không phải bản Google Play): sử dụng `REQUEST_INSTALL_PACKAGES` chỉ khi bạn chủ động bấm cài đặt bản cập nhật đã xác thực SHA-256.
 
-### 6. Quyền của người dùng & Xóa dữ liệu
+### 6. Quyền của người dùng, Xóa dữ liệu & Liên hệ
 Toàn bộ dữ liệu ứng dụng nằm ngay trên thiết bị của bạn. Bạn có thể xóa dữ liệu mô hình AI ngay trong Cài đặt ứng dụng, hoặc xóa toàn bộ dữ liệu ứng dụng bất kỳ lúc nào thông qua *Cài đặt hệ thống → Ứng dụng → Siêu Cấp Office A.i → Xóa dữ liệu* hoặc gỡ cài đặt ứng dụng.
+
+Mọi thắc mắc về quyền riêng tư hoặc cấp phép sử dụng phần mềm, vui lòng xem [LICENSE](./LICENSE) hoặc liên hệ tác giả **Nguyễn Hiệp** qua Zalo [`0369889558`](https://zalo.me/0369889558), Facebook [Nguyễn Hiệp](https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN) hoặc [GitHub Issues](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/issues).
 
 ---
 
@@ -62,4 +64,4 @@ All external network traffic strictly uses **HTTPS** and occurs only for explici
 - Because all app data is stored locally on your device, you can delete downloaded AI models inside App Settings or erase all app data at any time via Android System Settings or by uninstalling the app.
 
 ### 6. Contact
-For privacy or AI safety inquiries, contact the developer via [GitHub Issues](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai/issues) or Zalo `0369889558`.
+For privacy, AI safety, or licensing inquiries, see [LICENSE](./LICENSE) or contact **Nguyễn Hiệp** via Facebook ([Nguyễn Hiệp](https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN)), Zalo ([`0369889558`](https://zalo.me/0369889558)), or [GitHub Issues](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/issues).

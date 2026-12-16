@@ -11,6 +11,7 @@
 [![Total Downloads](https://img.shields.io/github/downloads/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/total?label=L%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=16a34a&style=for-the-badge)](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases)
 [![Platforms](https://img.shields.io/badge/N%E1%BB%81n%20t%E1%BA%A3ng-Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20Android-0f172a?style=for-the-badge)](#tải-về-chính-thức-v020)
 [![Offline AI](https://img.shields.io/badge/AI%20Offline-100%25%20C%E1%BB%A5c%20b%E1%BB%99-059669?style=for-the-badge)](#ai-tiếng-việt-offline-100--bảo-mật-tuyệt-đối)
+[![License](https://img.shields.io/badge/Gi%E1%BA%A5y%20ph%C3%A9p-Mi%E1%BB%85n%20ph%C3%AD%20C%C3%A1%20nh%C3%A2n%20%26%20Nh%C3%A0%20n%C6%B0%E1%BB%9Bc-b45309?style=for-the-badge)](./LICENSE)
 
 <p>
   <a href="#tải-về-chính-thức-v020"><strong>Tải về ngay</strong></a> •
@@ -18,6 +19,7 @@
   <a href="#tính-năng-nổi-bật"><strong>Tính năng nổi bật</strong></a> •
   <a href="#cơ-chế-tự-động-cập-nhật-auto-update"><strong>Auto-Update</strong></a> •
   <a href="#hướng-dẫn-cài-đặt-nhanh"><strong>Hướng dẫn cài đặt</strong></a> •
+  <a href="#bản-quyền--giấy-phép-sử-dụng"><strong>Giấy phép & Bản quyền</strong></a> •
   <a href="./PRIVACY_POLICY.md"><strong>Quyền riêng tư</strong></a>
 </p>
 
@@ -192,10 +194,28 @@ sudo dnf install ./Sieu-Cap-Office-Ai-0.2.1-linux-x64-offline-ai.rpm
 
 ---
 
+## Bản quyền & Giấy phép sử dụng
+
+**Siêu Cấp Office A.i** thuộc bản quyền sở hữu của tác giả **Nguyễn Hiệp** (`© 2026 Nguyễn Hiệp. Bảo lưu mọi quyền.`). Xem toàn văn điều khoản song ngữ Việt / Anh tại **[LICENSE](./LICENSE)**.
+
+- **Sử dụng miễn phí 100% cho:**
+  - **Người dùng cá nhân** (mục đích cá nhân, học tập, phi thương mại).
+  - **Cơ quan, tổ chức thuộc Nhà nước:** Cơ quan hành chính nhà nước các cấp, đơn vị sự nghiệp công lập (trường học công lập, bệnh viện công lập...), cơ quan Đảng, Lực lượng vũ trang nhân dân (Công an, Quân đội) và các tổ chức chính trị - xã hội.
+- **Doanh nghiệp & đối tượng khác (Liên hệ cấp phép):** Doanh nghiệp tư nhân, công ty, doanh nghiệp nhà nước hoạt động kinh doanh thương mại, hộ kinh doanh và các tổ chức khác vui lòng liên hệ trực tiếp tác giả **Nguyễn Hiệp** qua **Facebook** hoặc **Zalo** bên dưới để được cấp phép sử dụng hợp lệ.
+- **Quy định khi chia sẻ lại phần mềm:** Chỉ chia sẻ bộ cài gốc nguyên vẹn, miễn phí, không gắn quảng cáo/mã độc và **bắt buộc ghi rõ nguồn gốc phần mềm + bản quyền tác giả**:
+
+> **Nguồn gốc phần mềm:** Siêu Cấp Office A.i — https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases  
+> **Bản quyền tác giả:** Nguyễn Hiệp  
+> **Facebook:** https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN  
+> **Zalo:** 0369889558 (https://zalo.me/0369889558)
+
+---
+
 ## Chính sách quyền riêng tư & Liên hệ hỗ trợ
 
+- **Giấy phép sử dụng & Bản quyền:** [LICENSE](./LICENSE) (`© 2026 Nguyễn Hiệp`)
 - **Chính sách quyền riêng tư:** [PRIVACY_POLICY.md](./PRIVACY_POLICY.md)
 - **Báo lỗi & Góp ý tính năng:** [GitHub Issues](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/issues)
-- **Nhà phát triển:** SuperVjpProMaxUltraPlusHighQualityVN
-- **Facebook:** [SuperVjpProMaxUltraPlusHighQualityVN](https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN)
-- **Zalo hỗ trợ:** [0369 889 558](https://zalo.me/0369889558)
+- **Tác giả & Chủ sở hữu bản quyền:** Nguyễn Hiệp
+- **Facebook:** [Nguyễn Hiệp](https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN)
+- **Zalo hỗ trợ & cấp phép:** [0369 889 558](https://zalo.me/0369889558)
