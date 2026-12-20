@@ -7,6 +7,8 @@
 **Bộ ứng dụng văn phòng Việt Nam chạy Offline 100% tích hợp AI cục bộ**  
 *Soạn thảo văn bản chuẩn Nghị định 30/2020/NĐ-CP • Bảng tính Excel (`.xlsx`) • PDF Studio & OCR Tiếng Việt*
 
+[![Trang chủ](https://img.shields.io/badge/Trang%20ch%E1%BB%A7-sieucapoffice.pages.dev-d93829?style=for-the-badge)](https://sieucapoffice.pages.dev)
+[![Siêu Cấp Soft](https://img.shields.io/badge/H%E1%BB%87%20sinh%20th%C3%A1i-Si%C3%AAu%20C%E1%BA%A5p%20Soft-eab308?style=for-the-badge)](https://sieucapsoft.pages.dev)
 [![Latest Release](https://img.shields.io/github/v/release/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases?label=Phi%C3%AAn%20b%E1%BA%A3n&color=1a73e8&style=for-the-badge)](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/total?label=L%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=16a34a&style=for-the-badge)](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases)
 [![Platforms](https://img.shields.io/badge/N%E1%BB%81n%20t%E1%BA%A3ng-Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20Android-0f172a?style=for-the-badge)](#tải-về-chính-thức-v020)
@@ -14,6 +16,7 @@
 [![License](https://img.shields.io/badge/Gi%E1%BA%A5y%20ph%C3%A9p-Mi%E1%BB%85n%20ph%C3%AD%20C%C3%A1%20nh%C3%A2n%20%26%20Nh%C3%A0%20n%C6%B0%E1%BB%9Bc-b45309?style=for-the-badge)](./LICENSE)
 
 <p>
+  <a href="https://sieucapoffice.pages.dev"><strong>Trang chủ chính thức</strong></a> •
   <a href="#tải-về-chính-thức-v020"><strong>Tải về ngay</strong></a> •
   <a href="#ảnh-giao-diện-thật"><strong>Ảnh giao diện thật</strong></a> •
   <a href="#tính-năng-nổi-bật"><strong>Tính năng nổi bật</strong></a> •
@@ -204,6 +207,7 @@ sudo dnf install ./Sieu-Cap-Office-Ai-0.2.1-linux-x64-offline-ai.rpm
 - **Doanh nghiệp & đối tượng khác (Liên hệ cấp phép):** Doanh nghiệp tư nhân, công ty, doanh nghiệp nhà nước hoạt động kinh doanh thương mại, hộ kinh doanh và các tổ chức khác vui lòng liên hệ trực tiếp tác giả **Nguyễn Hiệp** qua **Facebook** hoặc **Zalo** bên dưới để được cấp phép sử dụng hợp lệ.
 - **Quy định khi chia sẻ lại phần mềm:** Chỉ chia sẻ bộ cài gốc nguyên vẹn, miễn phí, không gắn quảng cáo/mã độc và **bắt buộc ghi rõ nguồn gốc phần mềm + bản quyền tác giả**:
 
+> **Trang chủ chính thức:** https://sieucapoffice.pages.dev (thuộc hệ sinh thái https://sieucapsoft.pages.dev)  
 > **Nguồn gốc phần mềm:** Siêu Cấp Office A.i — https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases  
 > **Bản quyền tác giả:** Nguyễn Hiệp  
 > **Facebook:** https://www.facebook.com/SuperVjpProMaxUltraPlusHighQualityVN  
@@ -213,6 +217,7 @@ sudo dnf install ./Sieu-Cap-Office-Ai-0.2.1-linux-x64-offline-ai.rpm
 
 ## Chính sách quyền riêng tư & Liên hệ hỗ trợ
 
+- **Trang chủ chính thức:** [sieucapoffice.pages.dev](https://sieucapoffice.pages.dev) • [Hệ sinh thái Siêu Cấp Soft](https://sieucapsoft.pages.dev)
 - **Giấy phép sử dụng & Bản quyền:** [LICENSE](./LICENSE) (`© 2026 Nguyễn Hiệp`)
 - **Chính sách quyền riêng tư:** [PRIVACY_POLICY.md](./PRIVACY_POLICY.md)
 - **Báo lỗi & Góp ý tính năng:** [GitHub Issues](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/issues)
