@@ -127,7 +127,7 @@ Hỗ trợ chế độ máy tính bảng với vùng trang A4 tự phóng to d�
 
 ---
 
-## Tải về chính thức (`v0.2.1`)
+## Tải về chính thức:
 
 👉 **[Xem trang phát hành mới nhất (Latest Release)](https://github.com/hocsinhchuyentoank14-lang/sieu-cap-office-ai-releases/releases/latest)**
 
