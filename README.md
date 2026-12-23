@@ -85,10 +85,6 @@ Hỗ trợ đầy đủ bảng tính `.xlsx`, công thức tính toán (`=SUM`, 
 
 Hỗ trợ chế độ máy tính bảng với vùng trang A4 tự phóng to dễ đọc, ẩn nút cửa sổ desktop, tích hợp nút nổi chạm nhanh **AI Nhanh** & **NĐ 30** cùng AI chạy trực tiếp trên thiết bị (**Gemini Nano AICore NPU** & **Gemma 4 E2B IT LiteRT-LM**).
 
-<div align="center">
-  <img src="./docs/screenshots/05-android-tablet.png" alt="Giao diện Android Tablet của Siêu Cấp Office A.i" width="90%" />
-</div>
-
 <sub><em>Giao diện <strong>Android Tablet</strong> gọn gàng, tối ưu thao tác chạm với thanh công cụ linh hoạt và nút nổi AI Nhanh / NĐ 30.</em></sub>
 
 ---
